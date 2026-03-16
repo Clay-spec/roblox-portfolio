@@ -13,6 +13,7 @@ export default function RobloxPortfolioTemplate() {
         "A Luau-based replay system for Roblox that records live gameplay transforms and replays them inside a ViewportFrame. Built with clone-based timeline capture, per-frame sampling, adjustable replay length, and a responsive UI for toggles and sliders.",
       tags: ["Luau", "Replay System", "ViewportFrame", "UI"],
       accent: "from-cyan-400/20 to-blue-500/20",
+      thumbnail: "https://t7.rbxcdn.com/180DAY-57443971b3b446cb6440e98718617428",
       link: "https://www.roblox.com/games/8020318924/Recording-System-Showcase",
       cta: "Play on Roblox",
     },
@@ -23,6 +24,7 @@ export default function RobloxPortfolioTemplate() {
         "A Roblox quiz game that tests your California DMV knowledge using real permit test questions. Players answer multiple-choice questions before the timer runs out, compete with others, and track correct and incorrect answers on a leaderboard.",
       tags: ["Luau", "Quiz System", "UI", "Gameplay"],
       accent: "from-orange-400/20 to-red-500/20",
+      thumbnail: "https://t5.rbxcdn.com/180DAY-2d1bce8a7bbdcdd0e6dc378c7b6f566c",
       link: "https://www.roblox.com/games/82445762490588/DMV-CALIFORNIA-2026-TEST",
       cta: "Play on Roblox",
     },
@@ -33,6 +35,7 @@ export default function RobloxPortfolioTemplate() {
         "A physics demonstration where homing rockets intercept moving targets using quadratic interception logic to predict impact trajectories.",
       tags: ["Luau", "Physics", "Trajectory", "Interception"],
       accent: "from-violet-400/20 to-fuchsia-500/20",
+      thumbnail: "https://t6.rbxcdn.com/180DAY-22ffc3da9aa08e9c1981bf697e274021",
       link: "https://www.roblox.com/games/83499849593611/Homing-Missile-Showcase",
       cta: "Play on Roblox",
     },
@@ -43,6 +46,7 @@ export default function RobloxPortfolioTemplate() {
         "Physics-based basketball shooting system with a skill-based timing meter.",
       tags: ["Luau", "Physics", "Trajectory", "Gameplay"],
       accent: "from-emerald-400/20 to-teal-500/20",
+      thumbnail: "https://t3.rbxcdn.com/180DAY-3b2ec062707376a89a223ea44c20d408",
       link: "https://www.roblox.com/games/138428556561179/Basketball-Trajectory",
       cta: "Play on Roblox",
     },
@@ -217,10 +221,22 @@ export default function RobloxPortfolioTemplate() {
               key={project.title}
               className="group rounded-[2rem] border border-white/10 bg-white/5 p-5 transition duration-300 hover:-translate-y-1 hover:border-white/20 hover:bg-white/[0.07]"
             >
-              <div className={`mb-5 h-48 rounded-[1.5rem] border border-white/10 bg-gradient-to-br ${project.accent} p-4`}>
-                <div className="flex h-full items-end rounded-[1.2rem] border border-white/10 bg-black/20 p-4">
+              <div className="relative mb-5 h-48 overflow-hidden rounded-[1.5rem] border border-white/10">
+                {project.thumbnail && (
+                  <img
+                    src={project.thumbnail}
+                    alt={project.title}
+                    className="absolute inset-0 h-full w-full object-cover opacity-30"
+                  />
+                )}
+
+                <div className={`absolute inset-0 bg-gradient-to-br ${project.accent}`} />
+
+                <div className="relative flex h-full items-end rounded-[1.2rem] border border-white/10 bg-black/20 p-4">
                   <div>
-                    <p className="text-xs font-medium uppercase tracking-[0.18em] text-white/55">{project.type}</p>
+                    <p className="text-xs font-medium uppercase tracking-[0.18em] text-white/55">
+                      {project.type}
+                    </p>
                     <p className="mt-2 text-xl font-semibold text-white">{project.title}</p>
                   </div>
                 </div>
