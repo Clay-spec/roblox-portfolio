@@ -145,7 +145,7 @@ export default function RobloxPortfolioTemplate() {
                       <p className="text-xs font-medium uppercase tracking-[0.22em] text-cyan-200/70">
                         Featured Build
                       </p>
-                      <h2 className="mt-2 text-2xl font-semibold">Basketball Systems & Physics Work</h2>
+                      <h2 className="mt-2 text-2xl font-semibold">Roblox Systems & Gameplay Engineering</h2>
                     </div>
                     <div className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/60">
                       Case Study
@@ -155,10 +155,10 @@ export default function RobloxPortfolioTemplate() {
                   <div className="rounded-[1.5rem] border border-white/10 bg-gradient-to-br from-cyan-400/15 via-transparent to-blue-500/15 p-5">
                     <div className="grid gap-3 sm:grid-cols-2">
                       {[
-                        "Dribble and shot flow systems",
-                        "Physics-aware sports handling",
-                        "Responsive movement and input",
-                        "Reusable module architecture",
+                        "Custom gameplay mechanics and experimental systems",
+                        "Module loader with an organized debugging system",
+                        "Anticheat disabling popular exploitations",
+                        "Physics-driven gameplay and simulations",
                       ].map((item) => (
                         <div
                           key={item}
@@ -204,10 +204,10 @@ export default function RobloxPortfolioTemplate() {
         <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-sm font-medium uppercase tracking-[0.22em] text-cyan-200/70">Selected Work</p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Projects shaped around basketball gameplay, physics support, and maintainable Luau code.</h2>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">Showcases</h2>
           </div>
           <p className="max-w-xl text-sm leading-6 text-white/55">
-            A mix of Roblox basketball systems, physics-focused support work, and reusable Luau architecture designed to improve responsiveness, structure, and long-term scalability.
+            A mix of Roblox basketball systems, cash grab systems, UI work, physics showcases, and etc.
           </p>
         </div>
 
@@ -253,7 +253,6 @@ export default function RobloxPortfolioTemplate() {
       <section id="stack" className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10">
         <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-white/6 to-white/[0.03] p-7 sm:p-8">
           <p className="text-sm font-medium uppercase tracking-[0.22em] text-cyan-200/70">Stack & Workflow</p>
-          <h2 className="mt-3 text-3xl font-semibold tracking-tight">Tools and patterns I use to build organized Luau systems.</h2>
           <div className="mt-8 flex flex-wrap gap-3">
             {stack.map((item) => (
               <span
