@@ -42,6 +42,16 @@ export default function RobloxPortfolioTemplate() {
       cta: "Play on Roblox",
     },
     {
+      title: "Anticheat method testing",
+      type: "Anticheat",
+      description: "A game showcasing my methods of anticheats making exploits harder to accomplish",
+      tags: ["Anticheat", "System"],
+      accent: "from-indigo-400/20 to-sky-400/20",
+      thumbnail: "https://t5.rbxcdn.com/180DAY-2d1bce8a7bbdcdd0e6dc378c7b6f566c",
+      link: "https://www.roblox.com/games/107310202687356/Anticheat-method-testing",
+      cta: "Play on Roblox",
+    },
+    {
       title: "Homing Missile Showcase",
       type: "Physics / Interception",
       description:
